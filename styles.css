@@ -1,0 +1,36 @@
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    display: flex;
+    padding: 2px 10px;
+}
+
+.title {
+    font-weight: lighter;
+}
+
+.main-img {
+    box-shadow: 0px 2px 5px lightgray;
+    width: 325px;
+}
+
+.info {
+    padding: 2px 30px;
+    width: 540px;
+
+}
+.heading {
+    font-size: medium;
+    
+}
+.rating {
+    width: 100px;
+}
+
+.bread {
+    font-size: smaller;
+    color: #565959;
+}
+
+.link-colour {
+    color: #007185;
+}
